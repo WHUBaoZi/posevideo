@@ -1,0 +1,119 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+
+# Local environments and package caches
+.pixi/
+**/.pixi/
+.venv/
+venv/
+env/
+node_modules/
+
+# Android build artifacts
+android/**/.gradle/
+android/**/build/
+android/**/.idea/
+android/**/.kotlin/
+android/**/local.properties
+android/**/*.iml
+
+# Local phone/AR capture exports
+AndoridData/
+AndroidData/
+polycam/
+
+# MetaCam EDU clean vendored build/deployment artifacts
+scripts/metacam/edu_clean/**/lib/
+scripts/metacam/edu_clean/**/bin/
+scripts/metacam/edu_clean/**/build/
+scripts/metacam/edu_clean/**/devel/
+scripts/metacam/edu_clean/**/node_modules/
+scripts/metacam/edu_clean/**/__pycache__/
+scripts/metacam/edu_clean/fastlio2_deployment/
+scripts/metacam/edu_clean/fastlivo_deployment/
+
+# Temporary and archived working files
+temp/
+*.tmp
+*.log
+
+# Raw data and generated workspaces
+3dgs/work/
+lidar/
+metacam_data/
+outputs/
+docs/
+third_party/
+*.bag
+*.mcap
+
+# Codex scratch additions that are not intentionally promoted
+codex_work/reports/
+codex_work/tools/
+
+# DN-Splatter / Nerfstudio generated datasets, training runs, and exports
+outputs/**/datasets/
+outputs/**/runs/*/dataset/
+outputs/**/runs/*/train/
+outputs/**/runs/*/exports/
+outputs/**/runs/*/colmap/
+outputs/**/runs/*/logs/
+outputs/**/colmap/
+outputs/**/inputs/**/*.ply
+
+# Checkpoints, tensorboard, and run databases
+*.ckpt
+events.out.tfevents*
+wandb/
+
+# Point clouds, depths, normals, and other large numeric arrays
+*.ply
+*.pcd
+*.las
+*.laz
+*.npy
+*.npz
+
+# Images / video
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.exr
+*.mp4
+*.mov
+*.avi
+
+# COLMAP generated databases and binary models
+*.db
+database.db
+cameras.bin
+images.bin
+points3D.bin
+frames.bin
+rigs.bin
+
+# Local project notes outside the current MetaCam cleanup scope
+scripts/PFGS360/
+scripts/metacam/command.md
+scripts/metacam/.py
+
+# Final generated output/data ignores. Keep these after any legacy exceptions.
+outputs/
+metacam_data/
+docs/
+third_party/
+outputs
